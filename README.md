@@ -26,7 +26,7 @@ My long-term goal is to pursue an academic research career in bioinformatics and
 
 ## Research experience
 
-### Anhuma — Undergraduate thesis
+### Anhuma - Undergraduate thesis
 
 **UTFPR | 2026–present**  
 **Supervisor:** Prof. Dr. Robson Parmezan Bonidia
@@ -45,7 +45,7 @@ Current activities include literature review, bibliometric analysis, investigati
 
 **Status:** Research and methodological planning in progress. The complete tool implementation and experimental evaluation have not yet been completed.
 
-### Undergraduate research — Bioinformatics
+### Undergraduate research - Bioinformatics
 
 **2026–present | Scholarship associated with the University of São Paulo (USP)**  
 **Supervision:** Prof. Dr. Robson Parmezan Bonidia, UTFPR  
@@ -61,7 +61,7 @@ Research on computational methods for representing DNA, RNA, and protein sequenc
 
 **Status:** Ongoing research; comprehensive experimental validation remains to be completed.
 
-### Undergraduate research — Computer vision and machine learning
+### Undergraduate research - Computer vision and machine learning
 
 **PIBIT/CNPq, UTFPR | 2024–2025 | Completed**
 
@@ -83,7 +83,7 @@ Participated in the research project *Sistemas Computacionais Inteligentes — c
 
 ## Selected projects
 
-### BioTrace — Biological sequence analysis
+### BioTrace - Biological sequence analysis
 
 Personal, educational scientific software project for reproducible analysis of biological sequences from FASTA and FASTQ files.
 
@@ -101,7 +101,7 @@ Personal, educational scientific software project for reproducible analysis of b
 
 [Repository](https://github.com/marianagpalacios/BioTrace)
 
-### DataLake — Data engineering and traceability
+### DataLake - Data engineering and traceability
 
 Personal educational data engineering project using synthetic healthcare data to simulate ingestion, validation, transformation, persistence, and controlled data access.
 
@@ -117,7 +117,7 @@ Personal educational data engineering project using synthetic healthcare data to
 
 [Repository](https://github.com/marianagpalacios/DataLake)
 
-### Japiim Educadores — AI literacy platform
+### Japiim Educadores - AI literacy platform
 
 **Collaborative academic software engineering project, UTFPR | August–December 2026 | Completed MVP**
 
@@ -162,7 +162,7 @@ Scientific research software developed during the PIBIT/CNPq undergraduate resea
 
 ## Professional experience
 
-### Information Technology Intern — COGETI, UTFPR
+### Information Technology Intern - COGETI, UTFPR
 
 **UTFPR, Cornélio Procópio campus | 2025–present**
 
