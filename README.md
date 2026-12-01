@@ -1,604 +1,259 @@
-# 👩‍💻 Mariana Gasparotto Palácios
+# Mariana Gasparotto Palácios
 
-🎓 **Estudante de Engenharia de Software — UTFPR**  
-💻 **Engenharia de Software | Bioinformática | Ciência de Dados | Computação Científica**  
-🔬 **Desenvolvimento de Software | Pesquisa Científica | Software Científico**  
-📍 Cornélio Procópio — PR, Brasil
+**Software Engineering Undergraduate | Bioinformatics & Scientific Computing | Undergraduate Researcher**
 
-📧 **E-mail:** marianagp294@gmail.com  
-🔗 **LinkedIn:** [linkedin.com/in/mariana-gasparotto-palácios-8190012ba](https://www.linkedin.com/in/mariana-gasparotto-pal%C3%A1cios-8190012ba/)  
-📚 **Currículo Lattes:** [lattes.cnpq.br/7007127332359292](http://lattes.cnpq.br/7007127332359292)
+Cornélio Procópio, Paraná, Brazil · Federal University of Technology – Paraná (UTFPR)
 
----
+[LinkedIn](https://www.linkedin.com/in/mariana-gasparotto-pal%C3%A1cios-8190012ba/) · [Lattes CV](http://lattes.cnpq.br/7007127332359292) · [Email](mailto:marianagp294@gmail.com)
 
-## 🚀 Sobre mim
+## About me
 
-Sou estudante de **Engenharia de Software na Universidade Tecnológica Federal do Paraná (UTFPR)**, com atuação em desenvolvimento e manutenção de sistemas, pesquisa científica e projetos nas áreas de dados e bioinformática.
+I am a Software Engineering undergraduate at UTFPR, Brazil, interested in the intersection of computer science, biology, data science, and scientific research. My current research explores computational representations of biological sequences, including traditional descriptors, biological language model embeddings, and hybrid approaches.
 
-Atualmente, desenvolvo meu **Trabalho de Conclusão de Curso (TCC)** na área de bioinformática. A pesquisa investiga técnicas de representação de sequências biológicas, comparando descritores tradicionais, embeddings obtidos por modelos de linguagem e representações híbridas para DNA, RNA e proteínas. O trabalho está associado à proposta de desenvolvimento da ferramenta **Anhuma**.
+Alongside my academic research, I work on the development and maintenance of institutional web systems at UTFPR. I also build personal and collaborative projects to apply software engineering principles to scientific computing, data engineering, and educational technology.
 
-Atualmente, também desenvolvo atividades de **Iniciação Científica em Bioinformática**, com bolsa vinculada à **Universidade de São Paulo (USP)** e orientação do **Prof. Dr. Robson Parmezan Bonidia**, na **UTFPR - Campus Cornélio Procópio**.
+My long-term goal is to pursue an academic research career in bioinformatics and scientific computing, particularly in applications of computational methods to biology, biodiversity, and environmental conservation. I value reproducibility, data provenance, careful experimental evaluation, interdisciplinary collaboration, and continuous learning.
 
-A pesquisa envolve a investigação de representações computacionais de sequências biológicas, modelos de linguagem, revisão sistemática da literatura e planejamento de avaliações experimentais reproduzíveis.
+## Research interests
 
-Meu objetivo é consolidar uma formação interdisciplinar em **Engenharia de Software, Bioinformática e Computação Científica**, com perspectiva de continuidade na pesquisa acadêmica.
+- Bioinformatics and computational biology
+- Biological sequence analysis and representation
+- Biological language models and machine learning
+- Scientific software and reproducible computational research
+- Data science, statistics, and data engineering
+- Computational approaches to biodiversity and environmental conservation
+- Software engineering for research applications
 
-Também atuo na **Coordenadoria de Gestão de Tecnologia da Informação (COGETI) da UTFPR — Campus Cornélio Procópio**. Minha experiência começou com atividades relacionadas a suporte técnico, infraestrutura e redes e, atualmente, está concentrada na **DIPROSI**, com desenvolvimento e manutenção de sistemas web institucionais.
+## Research experience
 
-Nesse contexto, trabalho com tecnologias e práticas como **PHP, PostgreSQL, Git/GitLab, Docker, HTML/CSS, JavaScript, Propel ORM, ambientes de desenvolvimento e homologação, depuração, versionamento e manutenção de software existente**.
+### Anhuma — Undergraduate thesis
 
-Possuo experiência em **pesquisa científica**, incluindo Iniciação Científica PIBIT/CNPq nas áreas de visão computacional, inteligência artificial e aprendizado de máquina, utilizando **Python, TensorFlow/Keras e OpenCV** para desenvolvimento e avaliação experimental de modelos.
+**UTFPR | 2026–present**  
+**Supervisor:** Prof. Dr. Robson Parmezan Bonidia
 
-Paralelamente, desenvolvo projetos pessoais e acadêmicos voltados à **bioinformática, engenharia de dados, software científico e educação tecnológica**, buscando aplicar princípios de Engenharia de Software — como testes, documentação, versionamento, integração contínua, rastreabilidade e reprodutibilidade — a aplicações computacionais e científicas.
+Working title: *Comparative Evaluation of Feature Engineering Techniques Using Language Models for Biological Sequences*.
 
-Meu objetivo de longo prazo é seguir carreira acadêmica e aprofundar minha formação em **bioinformática e computação científica**, especialmente na aplicação de métodos computacionais à biologia, biodiversidade e conservação ambiental.
+My undergraduate thesis investigates computational representations of DNA, RNA, and protein sequences, comparing three approaches:
 
----
+- Traditional sequence descriptors: explicitly computed features.
+- Language model embeddings: learned vector representations of biological sequences.
+- Hybrid representations: combinations of traditional descriptors and embeddings.
 
-## 🧭 Áreas de interesse
+The study aims to evaluate predictive performance and computational cost through a reproducible experimental methodology. Anhuma is the proposed software tool intended to support this comparative evaluation.
 
-- 🧬 Bioinformática
-- 🔬 Computação científica
-- 🌿 Computação aplicada à biologia, biodiversidade e conservação ambiental
-- 📊 Ciência e Engenharia de Dados
-- 🤖 Inteligência Artificial e Machine Learning
-- 💻 Engenharia de Software
-- 🧪 Software científico e pesquisa reproduzível
-- 🗄️ Bancos de dados e APIs
-- ⚙️ Desenvolvimento Back-end
-- 🧠 Representações de sequências biológicas e modelos de linguagem
-- 📚 Metodologia de pesquisa científica e análise bibliométrica
+Current activities include literature review, bibliometric analysis, investigation of feature engineering methods and biological language models, and experimental planning.
 
----
+**Status:** Research and methodological planning in progress. The complete tool implementation and experimental evaluation have not yet been completed.
 
-## 💼 Experiência
+### Undergraduate research — Bioinformatics
 
-### Estagiária em Tecnologia da Informação — COGETI / UTFPR
+**2026–present | Scholarship associated with the University of São Paulo (USP)**  
+**Supervision:** Prof. Dr. Robson Parmezan Bonidia, UTFPR  
+**Commitment:** 20 hours per week
 
-**Universidade Tecnológica Federal do Paraná — Campus Cornélio Procópio**  
-**2025 — atual**
+Research on computational methods for representing DNA, RNA, and protein sequences, related to the Anhuma research initiative.
 
-Atuação na Coordenadoria de Gestão de Tecnologia da Informação da UTFPR.
+- Structured literature review and collaborative planning of a systematic literature review.
+- Investigation of traditional feature extraction methods and biological language models.
+- Study of embedding generation and hybrid sequence representations.
+- Preliminary assessment of computational feasibility and experimental design.
+- Documentation of methodological decisions and reproducibility requirements.
 
-#### 💻 Atuação atual — Desenvolvimento de Sistemas / DIPROSI
+**Status:** Ongoing research; comprehensive experimental validation remains to be completed.
 
-- desenvolvimento e manutenção de sistemas web institucionais;
-- manutenção e evolução de software existente;
-- desenvolvimento com **PHP, JavaScript, HTML e CSS**;
-- persistência e consultas com **PostgreSQL/SQL**;
-- utilização de **Propel ORM**;
-- controle de versão e colaboração com **Git e GitLab**;
-- utilização de **Docker** em ambiente de desenvolvimento;
-- trabalho com ambientes locais e de homologação;
-- depuração e investigação de falhas e comportamentos de sistemas;
-- análise de código e apoio às atividades de manutenção;
-- contato com fluxos reais de manutenção e evolução de software.
+### Undergraduate research — Computer vision and machine learning
 
-#### 🌐 Atuação anterior — Infraestrutura e Redes
+**PIBIT/CNPq, UTFPR | 2024–2025 | Completed**
 
-- suporte técnico à comunidade acadêmica;
-- apoio à infraestrutura de redes e conectividade;
-- monitoramento e manutenção de ambientes computacionais;
-- suporte a equipamentos, servidores e serviços de TI;
-- utilização de ferramentas de monitoramento, incluindo Zabbix;
-- contato com práticas de segurança da informação e infraestrutura institucional.
+Investigated artificial neural networks (ANNs) and convolutional neural networks (CNNs) for recognizing personal protective equipment in images.
 
----
+My activities included data preparation, model implementation, training, validation, architecture comparison, and analysis of evaluation metrics and confusion matrices using Python, TensorFlow/Keras, and OpenCV.
 
-## 🔬 Pesquisa e Extensão
+The best evaluated CNN achieved **97.22% accuracy in the experimental validation setting**. Practical limitations remained, including recognition of transparent protective glasses; this result should not be interpreted as evidence of production readiness.
 
-### 🧬 Anhuma — Trabalho de Conclusão de Curso
+The research resulted in a conference abstract presented at SICITE 2025.
 
-**UTFPR — Engenharia de Software**  
-**2026 — em andamento**  
-**Orientador:** Prof. Dr. Robson Parmezan Bonidia
+[Research repository](https://github.com/marianagpalacios/Sistema-De-Visao-Computacional-Para-Reconhecimento-Inteligente-De-Objetos)
 
-**Título provisório:**
+### Intelligent computational systems
 
-*Comparative Evaluation of Feature Engineering Techniques Using Language Models for Biological Sequences*
+**UTFPR | 2024**
 
-Pesquisa em bioinformática e computação científica voltada à avaliação comparativa de técnicas de representação de sequências biológicas.
+Participated in the research project *Sistemas Computacionais Inteligentes — controle avançado com ênfase em Mapas Cognitivos Fuzzy Dinâmicos* (Intelligent Computational Systems — advanced control with an emphasis on dynamic fuzzy cognitive maps), as part of my initial research training.
 
-O trabalho investiga diferentes abordagens de representação para sequências de **DNA, RNA e proteínas**, considerando três configurações principais:
+## Selected projects
 
-1. **Descritores tradicionais:** características computacionais explicitamente extraídas das sequências biológicas.
-2. **Embeddings de modelos de linguagem:** representações vetoriais aprendidas por modelos de linguagem aplicados a sequências biológicas.
-3. **Representações híbridas:** combinações entre descritores tradicionais e embeddings.
+### BioTrace — Biological sequence analysis
 
-A proposta busca avaliar o desempenho das diferentes representações em tarefas preditivas, considerando também seus custos computacionais.
+Personal, educational scientific software project for reproducible analysis of biological sequences from FASTA and FASTQ files.
 
-#### Objetivos da pesquisa
+- Sequence validation, FASTQ quality assessment, trimming, and length filtering.
+- Forward and reverse-complement handling, pairwise alignment, and local BLAST integration.
+- Identity and coverage metrics, result ranking, and reference-based classification.
+- JSON, CSV, and Markdown reports; provenance records, caching, and versioned reference data.
+- Streamlit interface, automated tests, and continuous integration.
 
-- investigar métodos de representação de sequências biológicas;
-- comparar descritores tradicionais, embeddings e representações híbridas;
-- analisar o impacto das diferentes representações no desempenho de modelos preditivos;
-- avaliar custos computacionais associados às técnicas;
-- desenvolver uma metodologia de comparação experimental reproduzível;
-- investigar possibilidades de integração das abordagens em uma ferramenta computacional.
+**Focus:** Computational reproducibility, traceability, and explicit scientific limitations.
 
-#### Atividades em desenvolvimento
+**Technologies:** Python, Biopython, Streamlit, NCBI BLAST+, pytest, GitHub Actions.
 
-- revisão da literatura científica;
-- análise bibliométrica de publicações relacionadas ao tema;
-- estudo de técnicas de feature engineering;
-- investigação de modelos de linguagem para sequências biológicas;
-- planejamento metodológico da avaliação experimental;
-- organização e documentação do projeto de pesquisa.
+> The bundled reference database is limited and intended for educational and experimental use. Results should not be used in isolation to draw taxonomic, ecological, clinical, or environmental conclusions.
 
-#### Ferramenta proposta: Anhuma
+[Repository](https://github.com/marianagpalacios/BioTrace)
 
-**Anhuma** é o nome definido para a ferramenta computacional proposta no contexto do TCC.
+### DataLake — Data engineering and traceability
 
-Seu objetivo será apoiar a avaliação comparativa de diferentes técnicas de representação de sequências biológicas, com atenção à reprodutibilidade experimental, rastreabilidade e avaliação de desempenho.
+Personal educational data engineering project using synthetic healthcare data to simulate ingestion, validation, transformation, persistence, and controlled data access.
 
-**Status:** pesquisa e planejamento metodológico em andamento. A implementação e a validação experimental da ferramenta ainda não estão concluídas.
+- CSV ingestion, raw data preservation, and SHA-256 file identification.
+- ETL pipeline, structural and row-level validation, rejected records, and data quality metrics.
+- PostgreSQL staging, data lineage, idempotency, and controlled reprocessing.
+- REST API with pagination and filters, database migrations, automated testing, and CI.
+- Docker-based development environment.
 
----
+**Focus:** Data quality, provenance, separation of concerns, testability, and reproducibility.
 
-### 🧬 Iniciação Científica — Bioinformática
+**Technologies:** Python, PostgreSQL, Pandas, FastAPI, Pydantic, SQLAlchemy, Alembic, Docker, pytest, GitHub Actions.
 
-**2026 — em andamento**
+[Repository](https://github.com/marianagpalacios/DataLake)
 
-**Financiamento:** Bolsa vinculada à Universidade de São Paulo (USP)
+### Japiim Educadores — AI literacy platform
 
-**Orientação:** Prof. Dr. Robson Parmezan Bonidia — UTFPR
+**Collaborative academic software engineering project, UTFPR | August–December 2026 | Completed MVP**
 
-**Dedicação:** 20 horas semanais
+A web platform designed to support critical, ethical, and responsible AI literacy among educators. Developed by a five-member team in the Software Engineering Integration Project course, in collaboration with the InteliGente/Japiim ecosystem.
 
-Pesquisa científica voltada à investigação de técnicas computacionais para representação de sequências biológicas, com foco em DNA, RNA e proteínas.
+**Implemented features**
 
-O estudo contempla descritores tradicionais, embeddings obtidos por modelos de linguagem biológicos e representações híbridas.
+- Reusable learning micromodules, diagnostic and final assessments, and learning activities with feedback.
+- Learning progress tracking and resumption.
+- Certificate issuance and public verification, including QR codes.
+- User, learning content, and course management.
+- Pseudonymized educational data exports in CSV and JSON to support future research.
 
-#### Objetivos da pesquisa
+**My contributions**
 
-- Investigar métodos computacionais de representação
-  de sequências biológicas;
-- Estudar modelos de linguagem aplicados a DNA, RNA
-  e proteínas;
-- Analisar estratégias de geração de embeddings;
-- Investigar a combinação de descritores tradicionais
-  com representações aprendidas;
-- Planejar avaliações comparativas de desempenho
-  preditivo e custo computacional;
-- Aplicar princípios de reprodutibilidade e
-  rastreabilidade à pesquisa científica.
+- Requirements elicitation and analysis, MVP definition, and project planning.
+- Initial architecture and development environment setup, including frontend, backend, and PostgreSQL configuration.
+- UI prototyping and frontend development with React and TypeScript, including user management interfaces.
+- Pilot educational content development, technical and academic documentation, and software validation.
+- Git-based collaboration and final release documentation.
 
-#### Atividades em desenvolvimento
+**Team validation results**
 
-- Revisão estruturada da literatura científica;
-- Participação no planejamento de uma revisão
-  sistemática da literatura em colaboração com
-  outro pesquisador;
-- Investigação de ferramentas e métodos de
-  feature engineering;
-- Estudo de modelos de linguagem para
-  sequências biológicas;
-- Análise preliminar de viabilidade computacional;
-- Planejamento metodológico e experimental;
-- Documentação das decisões científicas.
+- 197 automated tests passed: 40 frontend and 157 backend.
+- Successful continuous integration and 10 version-controlled database migrations.
+- Local load testing with 50 concurrent participants under a staggered-arrival scenario.
+- Learning and certification workflows validated locally.
 
-**Projeto relacionado:** Anhuma — Biological Sequence
-Representation Research.
+**Technologies:** React, TypeScript, Vite, Node.js, Express, PostgreSQL, Prisma, Docker Compose, GitHub Actions.
 
-**Status:** Pesquisa em andamento. A avaliação experimental completa e a validação científica ainda não foram concluídas.
+**Status:** The academic MVP was completed and delivered on December 1, 2026. Institutional deployment and further production validation remain future stages.
 
----
+[Repository](https://github.com/Bonidia/JapiimEscola) · [Final MVP release — v1.0.0-mvp](https://github.com/Bonidia/JapiimEscola/releases/tag/v1.0.0-mvp) · [Validation report](https://github.com/Bonidia/JapiimEscola/blob/v1.0.0-mvp/docs/validacao-final.md)
 
-### 🧠 Iniciação Científica — PIBIT/CNPq / UTFPR
+### Computer vision for personal protective equipment recognition
 
-**2024–2025 — concluída**
+Scientific research software developed during the PIBIT/CNPq undergraduate research project described above. Includes model implementation, experimental comparisons, and research documentation.
 
-Pesquisa envolvendo **visão computacional, inteligência artificial e aprendizado de máquina**, com desenvolvimento de modelos para reconhecimento automático de Equipamentos de Proteção Individual em imagens.
+**Technologies:** Python, TensorFlow, Keras, OpenCV, NumPy.
 
-#### Principais atividades
+[Repository](https://github.com/marianagpalacios/Sistema-De-Visao-Computacional-Para-Reconhecimento-Inteligente-De-Objetos)
 
-- desenvolvimento em **Python**;
-- utilização de **TensorFlow/Keras** e **OpenCV**;
-- comparação entre arquiteturas **ANN e CNN**;
-- preparação e pré-processamento de dados;
-- treinamento e validação de modelos;
-- análise de métricas e matrizes de confusão;
-- avaliação experimental de diferentes arquiteturas.
+## Professional experience
 
-A melhor arquitetura convolucional avaliada alcançou **97,22% de acurácia** no conjunto experimental utilizado.
+### Information Technology Intern — COGETI, UTFPR
 
-O trabalho resultou no resumo **“Sistema de Visão Computacional para Reconhecimento Inteligente de Objetos”**, publicado nos **Anais do XXX Seminário de Iniciação Científica e Tecnológica da UTFPR — SICITE 2025** e apresentado no evento.
+**UTFPR, Cornélio Procópio campus | 2025–present**
 
-🔗 [Repositório do projeto](https://github.com/marianagpalacios/Sistema-De-Visao-Computacional-Para-Reconhecimento-Inteligente-De-Objetos)
+**Current focus: institutional software development and maintenance (DIPROSI)**
 
----
+- Development and maintenance of institutional web applications and existing codebases.
+- PHP, JavaScript, HTML/CSS, PostgreSQL/SQL, and Propel ORM.
+- Git/GitLab collaboration, Docker-based development environments, and staging environments.
+- Debugging, code analysis, and investigation of system behavior.
 
-### 🧠 Sistemas Computacionais Inteligentes
+**Previous focus: IT infrastructure and networking**
 
-Participação, em 2024, no projeto de pesquisa **“Sistemas Computacionais Inteligentes — controle avançado com ênfase em Mapas Cognitivos Fuzzy Dinâmicos”**, na UTFPR.
+- Technical support for the academic community.
+- Network connectivity, computational infrastructure, equipment, and service support.
+- Monitoring with Zabbix and exposure to institutional information security practices.
 
-A experiência integrou minha formação inicial em pesquisa científica e sistemas computacionais inteligentes.
+## Outreach and mentoring
 
----
+### Meninas Digitais UTFPR-CP
 
-### 👩‍💻 Meninas Digitais UTFPR-CP
+**University outreach initiative, UTFPR | April 2026–present**
 
-**Projeto de extensão — UTFPR, Campus Cornélio Procópio | Abril de 2026 — atual**
+Member of an initiative affiliated with the Brazilian Computer Society's Meninas Digitais program, supporting the participation of girls and women in science, technology, engineering, and mathematics (STEM).
 
-Integrante do projeto parceiro **Meninas Digitais UTFPR-CP**, vinculado ao Programa Meninas Digitais da Sociedade Brasileira de Computação (SBC), voltado ao incentivo da participação de meninas e mulheres nas áreas de **Ciência, Tecnologia, Engenharia e Matemática (CTEM)**.
+My activities include developing educational materials, mentoring students, planning and supporting robotics workshops, and participating in Technovation Girls-related mentoring activities.
 
-#### Atividades
+### Robótica para Meninas (RPM)
 
-- pesquisa, elaboração e organização de apostilas, tutoriais e materiais didáticos para oficinas de letramento digital e robótica;
-- mentoria de estudantes, incluindo atividades no programa **Technovation Girls**;
-- planejamento, apoio e instrução em oficinas de robótica para estudantes da educação básica;
-- participação em ações de extensão, educação e divulgação científica e tecnológica.
+During the October 10, 2026 workshops, I mentored middle school students building LEGO robotic vehicles with ultrasonic sensors for obstacle avoidance and taught an introductory Arduino and programming workshop for high school students, including a practical traffic-light circuit.
 
-#### 🤖 Robótica para Meninas (RPM)
+These activities combine mentoring, programming education, educational material development, and university outreach.
 
-Ação vinculada ao projeto **Meninas Digitais**, com ciclo de oficinas previsto até **28 de novembro de 2026**.
+## Technical skills
 
-Em **10 de outubro de 2026**, atuei em duas atividades:
+The following tools and methods reflect experience across research, professional work, coursework, and personal projects; they do not imply equal proficiency in every technology.
 
-- **Ensino Fundamental — mentoria:** orientação das participantes na montagem de veículos robóticos com kits LEGO e sensores ultrassônicos para detecção e desvio de obstáculos;
-- **Ensino Médio — oficina ministrada:** introdução ao Arduino, fundamentos de programação e eletrônica básica, com construção prática de um semáforo utilizando Arduino.
+| Area | Tools and methods |
+| --- | --- |
+| Programming | Python, PHP, JavaScript, TypeScript, Java, C, SQL, R |
+| Bioinformatics | Biopython, NCBI BLAST+, FASTA/FASTQ processing, sequence analysis, sequence descriptors and embeddings |
+| Data science and AI | Pandas, NumPy, TensorFlow/Keras, OpenCV, machine learning, model evaluation, bibliometric analysis |
+| Web development | React, Vite, HTML, CSS, Node.js, Express, FastAPI, REST APIs |
+| Databases and data engineering | PostgreSQL, Prisma, Propel ORM, SQLAlchemy, Alembic, Pydantic, ETL, data quality and lineage |
+| Software engineering | Git, GitHub, GitLab, requirements analysis, architecture, automated testing, pytest, CI, GitHub Actions, documentation |
+| Infrastructure | Docker, Docker Compose, Linux, networking, Zabbix |
+| Research and development tools | JupyterLab, VS Code, PhpStorm, Overleaf/LaTeX, Parsifal |
 
-A atuação articula **mentoria, ensino de programação, desenvolvimento de materiais educacionais e extensão universitária**, promovendo o contato de meninas com computação e robótica.
+## Education
 
----
+**Bachelor's degree in Software Engineering — in progress**  
+Federal University of Technology – Paraná (UTFPR), Brazil | 2024–present
 
-# 🧬 Projetos em destaque
+Academic training complemented by studies in algorithms, databases, software architecture and testing, statistics, data science, artificial intelligence, bioinformatics, scientific computing, and research methodology.
 
-## 🌿 BioTrace
+## Publications
 
-**Plataforma open source para análise reproduzível de sequências biológicas.**
+Publication titles are kept in their original language for bibliographic accuracy.
 
-O BioTrace é um projeto pessoal de software científico voltado ao processamento e análise de sequências de DNA a partir de arquivos **FASTA e FASTQ**.
-
-### Principais funcionalidades
-
-- validação de sequências;
-- controle de qualidade de reads FASTQ;
-- trimming e filtros de comprimento;
-- tratamento de orientação forward/reverse complement;
-- alinhamento pairwise;
-- integração com **BLAST local**;
-- cálculo de identidade e cobertura;
-- ranking de resultados;
-- classificação baseada em banco de referência;
-- geração de indicadores;
-- relatórios em JSON, CSV e Markdown;
-- registro de informações de proveniência;
-- cache de análises;
-- banco de referência versionado;
-- interface com Streamlit;
-- testes automatizados;
-- integração contínua.
-
-### Tecnologias
-
-`Python` · `Biopython` · `Streamlit` · `NCBI BLAST+` · `Pytest` · `GitHub Actions`
-
-O projeto prioriza **reprodutibilidade computacional, rastreabilidade das análises e explicitação das limitações científicas dos dados utilizados**.
-
-> A base atualmente distribuída com o projeto é reduzida e destinada a fins educacionais e experimentais. Seus resultados não devem ser utilizados isoladamente para conclusões taxonômicas, ecológicas, clínicas ou ambientais.
-
-🔗 **Repositório:** [github.com/marianagpalacios/BioTrace](https://github.com/marianagpalacios/BioTrace)
-
----
-
-## 🗄️ DataLake
-
-**Plataforma educacional de Engenharia de Dados aplicada a dados sintéticos de saúde.**
-
-O projeto simula um fluxo profissional de ingestão, validação, transformação, rastreabilidade e disponibilização de dados.
-
-### Principais funcionalidades
-
-- ingestão de arquivos CSV;
-- preservação da camada de dados brutos;
-- identificação de arquivos por SHA-256;
-- pipeline ETL;
-- validação estrutural e linha a linha;
-- separação de registros válidos e rejeitados;
-- geração de métricas de qualidade;
-- staging em PostgreSQL;
-- rastreabilidade das execuções;
-- data lineage;
-- idempotência;
-- reprocessamento controlado;
-- API REST;
-- paginação e filtros;
-- testes automatizados;
-- cobertura de testes;
-- integração contínua;
-- containerização com Docker.
-
-### Tecnologias
-
-`Python` · `PostgreSQL` · `Pandas` · `FastAPI` · `Pydantic` · `SQLAlchemy` · `Alembic` · `Docker` · `Pytest` · `GitHub Actions`
-
-O projeto foi desenvolvido com foco em **qualidade de dados, rastreabilidade, separação de responsabilidades, testabilidade e reprodutibilidade**.
-
-🔗 **Repositório:** [github.com/marianagpalacios/DataLake](https://github.com/marianagpalacios/DataLake)
-
----
-
-## 🎓 Japiim Educação — Plataforma de Letramento em Inteligência Artificial
-
-**Projeto acadêmico colaborativo — UTFPR**  
-**2026 — em desenvolvimento**
-
-O **Japiim Escola**, também desenvolvido no contexto do projeto Japiim Edução, é uma plataforma educacional voltada ao letramento em Inteligência Artificial, com foco na formação de educadores.
-
-O projeto é desenvolvido no contexto da disciplina de Oficina de Integração do curso de Engenharia de Software da UTFPR.
-
-A proposta busca oferecer experiências de aprendizagem acessíveis e contextualizadas, apoiando professores na utilização crítica e responsável de ferramentas de Inteligência Artificial em suas práticas pedagógicas.
-
-### Funcionalidades planejadas
-
-- micromódulos educacionais de curta duração;
-- conteúdos sobre Inteligência Artificial e elaboração de prompts;
-- atividades práticas e situações-problema;
-- avaliações e quizzes;
-- acompanhamento do progresso dos participantes;
-- feedback sobre atividades;
-- emissão de certificados mediante critérios de conclusão;
-- interface responsiva e acessível.
-
-### Minhas contribuições
-
-- participação no levantamento e análise de requisitos;
-- definição do escopo e do produto mínimo viável (MVP);
-- participação no planejamento da arquitetura inicial;
-- configuração do ambiente de desenvolvimento;
-- estruturação inicial do front-end com **React, TypeScript e Vite**;
-- configuração inicial do back-end com **Node.js, Express e TypeScript**;
-- configuração do **PostgreSQL com Docker Compose**;
-- preparação de mecanismos de verificação do ambiente;
-- aplicação de práticas de versionamento com Git/GitHub;
-- organização de branches, commits e pull requests;
-- documentação técnica e orientações para reprodução do ambiente.
-
-### Tecnologias
-
-`React` · `TypeScript` · `Vite` · `Node.js` · `Express` · `PostgreSQL` · `Docker Compose` · `Git` · `GitHub`
-
-### Práticas de Engenharia de Software
-
-- análise de requisitos;
-- definição de MVP;
-- organização da arquitetura inicial;
-- configuração de ambiente reproduzível;
-- separação entre front-end e back-end;
-- controle de versão;
-- desenvolvimento colaborativo;
-- documentação técnica;
-- linting, build e verificação de tipos.
-
-**Status:** projeto em desenvolvimento. As funcionalidades descritas correspondem ao escopo planejado e não representam uma versão finalizada da plataforma.
-
-
----
-
-## 🦺 Sistema de Visão Computacional para Reconhecimento Inteligente de Objetos
-
-Projeto desenvolvido no contexto da **Iniciação Científica PIBIT/CNPq** para investigar modelos de aprendizado de máquina aplicados ao reconhecimento de Equipamentos de Proteção Individual.
-
-Foram comparadas diferentes arquiteturas de:
-
-- **ANN — Artificial Neural Networks**
-- **CNN — Convolutional Neural Networks**
-
-A melhor arquitetura CNN avaliada alcançou **97,22% de acurácia** no conjunto experimental utilizado.
-
-### Tecnologias
-
-`Python` · `TensorFlow` · `Keras` · `OpenCV` · `NumPy`
-
-🔗 **Repositório:** [github.com/marianagpalacios/Sistema-De-Visao-Computacional-Para-Reconhecimento-Inteligente-De-Objetos](https://github.com/marianagpalacios/Sistema-De-Visao-Computacional-Para-Reconhecimento-Inteligente-De-Objetos)
-
----
-
-# 🛠️ Tecnologias e ferramentas
-
-As tecnologias abaixo incluem ferramentas utilizadas em experiências profissionais, atividades acadêmicas, projetos pessoais e estudos.
-
-## Linguagens
-
-- Python
-- PHP
-- Java
-- JavaScript
-- TypeScript
-- C
-- SQL
-- R
-- HTML
-- CSS
-
-## Bioinformática e Computação Científica
-
-- Biopython
-- NCBI BLAST+
-- processamento de arquivos FASTA e FASTQ
-- análise de sequências biológicas
-- pipelines computacionais reproduzíveis
-- análise de representações de sequências biológicas
-- estudos sobre descritores e embeddings de modelos de linguagem
-- metodologia experimental para software científico
-
-## Ciência de Dados e Inteligência Artificial
-
-- Pandas
-- NumPy
-- TensorFlow
-- Keras
-- OpenCV
-- Machine Learning
-- Visão Computacional
-- análise e pré-processamento de dados
-- avaliação experimental de modelos
-- análise bibliométrica
-
-## Front-end
-
-- React
-- TypeScript
-- JavaScript
-- HTML
-- CSS
-- Vite
-
-## Back-end e Dados
-
-- Node.js
-- Express
-- FastAPI
-- Pydantic
-- SQLAlchemy
-- Alembic
-- Propel ORM
-- PostgreSQL
-- APIs REST
-- ETL
-- modelagem e qualidade de dados
-
-## Engenharia de Software
-
-- Git
-- GitHub
-- GitLab
-- testes automatizados
-- Pytest
-- integração contínua
-- GitHub Actions
-- documentação técnica
-- versionamento
-- manutenção de software
-- depuração
-- análise de requisitos
-- definição de MVP
-- arquitetura de software
-- branches e pull requests
-- linting e build
-- configuração de ambientes reproduzíveis
-- colaboração em projetos de software
-
-## Infraestrutura
-
-- Docker
-- Docker Compose
-- Linux
-- redes e infraestrutura de TI
-- monitoramento de serviços
-- Zabbix
-
-## Ferramentas
-
-- VS Code
-- PhpStorm
-- JupyterLab
-- GitHub
-- GitLab
-- Overleaf / LaTeX
-- Parsifal
-
----
-
-# 📚 Formação
-
-### 🎓 Engenharia de Software
-
-**Universidade Tecnológica Federal do Paraná — UTFPR**  
-**2024 — em andamento**
-
-Minha formação acadêmica está sendo complementada por estudos e projetos nas áreas de:
-
-- Engenharia de Software;
-- estruturas de dados e algoritmos;
-- bancos de dados;
-- ciência de dados;
-- bioinformática;
-- computação científica;
-- inteligência artificial;
-- estatística;
-- desenvolvimento de software;
-- arquitetura e testes de software;
-- pesquisa científica;
-- metodologia científica;
-- representações computacionais de sequências biológicas.
-
----
-
-## 🌎 Idiomas
-
-### Inglês
-
-**Avançado / fluente**
-
-- formação pela Wizard;
-- avaliação Pearson English Benchmark;
-- utilização frequente de documentação técnica e literatura científica em inglês;
-- desenvolvimento de atividades acadêmicas e leitura científica em língua inglesa.
-
----
-
-# 📄 Produção científica
-
-## Artigo em periódico
+### Journal article
 
 **Avaliação de desempenho entre modelos neurais convolucionais para classificação do Oxford-IIIT Pet Dataset**
 
-Revista **SODEBRÁS**, v. 20, n. 223, 2025.
+Giacon, H. D.; Palácios, R. H. C.; Palácios, M. G.; Mendonça, M.; Ortoncelli, A. R. *SODEBRÁS*, vol. 20, no. 223, 2025.
 
-**Autores:** Héctor Dorrighello Giacon, Rodrigo Henrique Cunha Palácios, Mariana Gasparotto Palácios, Márcio Mendonça e André Roberto Ortoncelli.
+[DOI: 10.29367/sbkzwh08](https://doi.org/10.29367/sbkzwh08)
 
-**DOI:** [10.29367/sbkzwh08](https://doi.org/10.29367/sbkzwh08)
-
----
-
-## Trabalho publicado em anais
+### Conference proceedings abstract
 
 **Sistema de Visão Computacional para Reconhecimento Inteligente de Objetos**
 
-Resumo publicado nos **Anais do XXX Seminário de Iniciação Científica e Tecnológica da UTFPR — SICITE 2025** e apresentado no evento.
+Mariana Palácios and Marcio Mendonça. Published in the proceedings of the XXX Seminário de Iniciação Científica e Tecnológica da UTFPR (SICITE 2025) and presented at the event.
 
-**Autores:** Mariana Palácios e Marcio Mendonça.
+Proceedings ISBN: 978-65-272-1846-3.
 
-**ISBN dos anais:** 978-65-272-1846-3
+## Awards and recognition
 
----
+- Bronze medal — I FITEC (2022)
+- Second place — MoFICA (2021)
+- First place — FEBIC (2021)
+- Finalist — MOSTRATEC (2021)
+- Outstanding student recognition — Rotary Club / Colégio Águia Master (2016, 2020, 2023)
+- Artistic recognition in a Lions Club student competition
 
-# 🏆 Premiações e reconhecimentos
+## Languages
 
-- 🥉 **Medalha de Bronze — I FITEC**, 2022
-- 🥈 **2º lugar — MoFICA**, 2021
-- 🥇 **1º lugar — FEBIC**, 2021
-- 🏅 **Finalista — MOSTRATEC**, 2021
-- 🏅 **Aluna Destaque — Rotary Club / Colégio Águia Master**, 2016, 2020 e 2023
-- 🎨 Reconhecimento artístico em competição estudantil do Lions Club
+- Portuguese — native language.
+- English — advanced/fluent; Wizard language education and Pearson English Benchmark assessment. Regular use of English-language technical documentation and scientific literature.
 
----
+## Contact
 
-# 🎯 Objetivos
-
-Busco construir uma formação interdisciplinar que una **Engenharia de Software, bioinformática, ciência de dados e pesquisa científica**, com perspectiva de continuidade acadêmica em programas de mestrado e doutorado.
-
-Tenho especial interesse em:
-
-- desenvolver software científico confiável e reproduzível;
-- aplicar computação à análise de dados biológicos;
-- investigar representações computacionais de sequências biológicas;
-- estudar bioinformática e computação aplicada à biodiversidade;
-- aprofundar conhecimentos em estatística e ciência de dados;
-- participar de projetos de pesquisa e desenvolvimento científico;
-- contribuir com projetos open source;
-- desenvolver ferramentas computacionais de apoio à pesquisa;
-- explorar aplicações da computação à conservação ambiental;
-- colaborar em pesquisas interdisciplinares e internacionais;
-- contribuir para a divulgação científica e a educação tecnológica.
-
----
-
-# 📫 Contato
-
-📧 **E-mail:** [marianagp294@gmail.com](mailto:marianagp294@gmail.com)  
-💼 **LinkedIn:** [Mariana Gasparotto Palácios](https://www.linkedin.com/in/mariana-gasparotto-pal%C3%A1cios-8190012ba/)  
-📚 **Lattes:** [7007127332359292](http://lattes.cnpq.br/7007127332359292)  
-💻 **GitHub:** [@marianagpalacios](https://github.com/marianagpalacios)
+- [LinkedIn](https://www.linkedin.com/in/mariana-gasparotto-pal%C3%A1cios-8190012ba/)
+- [Lattes CV](http://lattes.cnpq.br/7007127332359292)
+- [GitHub](https://github.com/marianagpalacios)
+- [Email](mailto:marianagp294@gmail.com)
