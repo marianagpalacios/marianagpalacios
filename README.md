@@ -2,7 +2,7 @@
 
 **Software Engineering Undergraduate | Bioinformatics & Scientific Computing | Undergraduate Researcher**
 
-Cornélio Procópio, Paraná, Brazil · Federal University of Technology – Paraná (UTFPR)
+Cornélio Procópio, Paraná, Brazil · Federal University of Technology - Paraná (UTFPR)
 
 [LinkedIn](https://www.linkedin.com/in/mariana-gasparotto-pal%C3%A1cios-8190012ba/) · [Lattes CV](http://lattes.cnpq.br/7007127332359292) · [Email](mailto:marianagp294@gmail.com)
 
