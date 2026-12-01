@@ -239,17 +239,17 @@ Proceedings ISBN: 978-65-272-1846-3.
 
 ## Awards and recognition
 
-- Bronze medal — I FITEC (2022)
-- Second place — MoFICA (2021)
-- First place — FEBIC (2021)
-- Finalist — MOSTRATEC (2021)
-- Outstanding student recognition — Rotary Club / Colégio Águia Master (2016, 2020, 2023)
+- Bronze medal - I FITEC (2022)
+- Second place - MoFICA (2021)
+- First place - FEBIC (2021)
+- Finalist - MOSTRATEC (2021)
+- Outstanding student recognition - Rotary Club / Colégio Águia Master (2016, 2020, 2023)
 - Artistic recognition in a Lions Club student competition
 
 ## Languages
 
-- Portuguese — native language.
-- English — advanced/fluent; Wizard language education and Pearson English Benchmark assessment. Regular use of English-language technical documentation and scientific literature.
+- Portuguese - native language.
+- English - advanced/fluent; Wizard language education and Pearson English Benchmark assessment. Regular use of English-language technical documentation and scientific literature.
 
 ## Contact
 
